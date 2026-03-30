@@ -1,0 +1,10 @@
+USE TestDB; 
+GO
+
+CREATE TABLE Users (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    FullName NVARCHAR(100),
+    Email NVARCHAR(100),
+    Role NVARCHAR(50)
+);
+GO
